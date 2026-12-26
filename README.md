@@ -24,7 +24,7 @@ every tank you turn on gets forced onto the american voice protocol. so the game
 Gunner HEAT PC için Türkçe ses modu. İçinde hazır TEK bir ses paketi var, hiçbir şey hazırlamanıza gerek yok, her tank için configden açıp kapatmanız yeterli.
 
 Türkçe sesler tek bir şifreli dosya olarak geliyor, ortalıkta .wav/.ogg dosyası yok, yani replik isimlerini ve klasörleri kurcalayamazsınız.
-Bir replik eksikse orijinal sesleri DEĞİL, HİÇBİR ŞEY duymazsınız. Karıştırma ayarı yok, orijinal seslere geri dönmeyi açmanın bir yolu da yok. Boşuna uğraşmayın, şapşik.
+Bir replik eksikse orijinal sesleri DEĞİL, HİÇBİR ŞEY duymazsınız. Karıştırma ayarı yok, orijinal seslere geri dönmeyi açmanın bir yolu da yok. Boşuna uğraşmayın, şapşikler sizi.
 
 ## Kurulum
 
