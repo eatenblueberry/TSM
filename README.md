@@ -1,4 +1,4 @@
-# TSM-GHPC release 1.0.0
+# TSM-GHPC release 1.0.1
 
 A Turkish sound mod for Gunner HEAT PC. There's ONE voice pack built in and you don't have to make anything, you just turn it on/off per tank.
 
@@ -19,7 +19,7 @@ every tank you turn on gets forced onto the american voice protocol. so the game
 
 ---
 
-# TSM-GHPC sürüm 1.0.0
+# TSM-GHPC sürüm 1.0.1
 
 Gunner HEAT PC için Türkçe ses modu. İçinde hazır TEK bir ses paketi var, hiçbir şey hazırlamanıza gerek yok, her tank için configden açıp kapatmanız yeterli.
 
